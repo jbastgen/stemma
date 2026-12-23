@@ -65,6 +65,10 @@ The three choices *Keep a copy … in each repository* and *Stemma should manage
 `users.inRepository`, `users.manageMailmap`) can be defaults or locks; a lock also decides for every repository, whatever its
 *Shared files* page says.
 
+A company that distributes new versions itself locks `general.installUpdates` with `false`: Stemma then never replaces itself, and the
+message about a new version only leads to its page. With `general.checkUpdates` locked too it does not look by itself, and
+`general.updateUrl` can name a version file of your own.
+
 ## All keys
 
 | Key | Type | Group | Built-in value |
@@ -102,6 +106,7 @@ The three choices *Keep a copy … in each repository* and *Stemma should manage
 | `appearance.gravatar` | yes/no | free | `false` |
 | `appearance.syntaxHighlighting` | yes/no | free | `true` |
 | `general.checkUpdates` | yes/no | free | `true` |
+| `general.installUpdates` | yes/no | free | `true` |
 | `general.logLevel` | text | free | `info` |
 | `general.refreshOnChange` | yes/no | free | `true` |
 | `general.reloadOnFocus` | yes/no | free | `true` |

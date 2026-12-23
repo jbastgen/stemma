@@ -2,6 +2,34 @@
 
 All notable changes to this project are documented here. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.0-beta7] - 2026-12-24
+
+### Added
+- **Sign in with the browser** to GitHub and GitLab (*Settings → Accounts → Sign in with the browser…*): Stemma shows a code, you allow the access on the page of the service, and the account is there, for Git and for pull requests. No access token to make by hand, and Stemma never sees the password. Tokens that expire (GitLab: after two hours) are renewed before they are used, also while the pull requests are open; when the service refuses that, the account says *has to sign in again*. Servers of your own (GitHub Enterprise, GitLab 17.2 or newer) work with the client id of an OAuth application registered there.
+- **Unlock with the keychain of the computer** (*Settings → Accounts*, on by default): the macOS keychain, the data protection of Windows or the Secret Service of Linux (`secret-tool`) keeps the key of the credential store, so Stemma no longer asks for the master password on this computer, and automatic fetching works from the start. The secrets stay in the encrypted file, the password is not stored, and the setting says what this means for their safety. Another computer, a changed password entered elsewhere and *Lock* lead to the question for the password as before. If you already have a master password, Stemma asks for it once more, then puts the key into the keychain and says so. Switch the setting off to be asked in every session.
+- **Worktrees can be moved, locked and cleaned up** (system Git, menu of a worktree in the side panel): *Move worktree…* takes changes that are not committed along, *Lock worktree…* keeps one on a disk that is not always connected from being removed, and *Clean up worktrees…* forgets those whose folder is gone.
+- **Signed tags** (system Git, with the GPG or SSH key that signs commits): the box *Sign this tag* when a tag is created and when a release or hotfix is finished, ticked by itself with `tag.gpgsign`. The details of a commit say whether the signature of its tag is valid, by whom, and warn when the tag was changed after signing.
+- **Submodules can be updated to the newest commit** of their remote, one or all (system Git): *Update to the newest commit* in the menu of a submodule, *Repository → Submodules and worktrees → Update submodules to the newest commits* for all. They follow the branch named in `.gitmodules`, else the default branch. Changed files are kept, and commits made in a submodule without a branch are not left behind.
+- **Git LFS completed** (system Git with `git-lfs`, *Repository → Tools → Git LFS files…*): set Git LFS up in a repository, track and untrack patterns, also with converting the files that are committed already, download all contents or one, and remove old contents that the server still has. The server now says which locks are your own.
+- **Zoom and compare pictures in the diff**: a bar above the pictures shows them *Side by side*, with a line to *Swipe* between the old and the new one, as an *Overlay* with a slider, or as their *Difference*, which marks the changed pixels and says how many there are (up to 25 million pixels). Zoom with the buttons, Ctrl/Cmd and the mouse wheel, a pinch or the keyboard, and drag to move; side by side both pictures move together, and enlarged pixels stay sharp. The chosen comparison is kept until you quit Stemma.
+- **Blame recognises moved and copied lines**: a choice above the lines shows the commit that really wrote a line instead of the one that moved it: *Moved lines* (within the file), *Moved and copied lines* (also from other files changed in the same commit) or *Copied from any file (slow)*. The tool tip says which file and line it came from, and *Blame the version before …* goes on there. A long search can be cancelled and does not hold up other work. Needs the system Git.
+- **Update from inside Stemma**: the message about a newer version and *Help → Check for updates* show what is new and offer *Update now*. Stemma then loads the version from its release page, checks its size and checksum, and puts it in place with a restart. Settings, logs and your own files stay, and the old version comes back if anything fails. Nothing is loaded before you press the button; *Settings → General → Offer to install a newer version* switches it off, also for a company (`general.installUpdates`).
+
+### Changed
+- **Licence 1.1**: the terms about warranty and liability are more detailed. You use Stemma at your own risk; as far as the law allows, the author is not liable for damage or for violations (of laws, contracts, licences or the rights of others) caused by using it.
+- **Documentation**: the user guide and the feature list were compared with the application and corrected, and have new pictures (pull requests, the command palette, notes, comparing, attributes). The website has the description and the features; the user guide, the FAQ and the download page are in the wiki.
+- **Download links**: the README of the public repository links straight to the archives of the newest version, and its wiki has the user guide, the feature list, the FAQ and the pages for companies.
+
+### Fixed
+- **Stemma could crash on macOS when a menu of the menu bar was opened.** The icons in these menus (new in 1.0.0-beta6) were kept in memory that Java moves or clears from time to time; now they stay where macOS reads them.
+- *Help → Website* and the page about the usage data open the website at its address, [www.bastgen.info/stemma](https://www.bastgen.info/stemma/), and *Help → FAQ* opens the FAQ in the wiki; they led to pages that do not exist.
+- *Settings → Labels* said that Stemma never commits the copy of the labels in the repository. It does, unless you choose to commit it yourself (*Settings → General*).
+- With `tag.gpgsign` in the Git configuration a tag without a message could not be created with the system Git: it waited for an editor. It is signed with its name as the message.
+- The message of a signed tag no longer contains the signature.
+- On macOS, programs installed with Homebrew (`git-lfs`, `gpg`, `git filter-repo`) were not found when Stemma was started from the Dock or the Finder.
+- The user guide, the FAQ and `INSTALL.txt` say how to start Stemma for the first time on macOS 15 and newer (*Open Anyway* in the system settings); the way with a right click no longer works there.
+- A rejected password for a Git LFS server is now explained like one for Git.
+
 ## [1.0.0-beta6] - 2026-12-23
 
 ### Added

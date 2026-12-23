@@ -40,10 +40,14 @@ with `linux`, `linux-aarch64`, `mac`, `mac-aarch64` for Apple silicon, or `win`)
 
 | System | Start |
 |--------|-------|
-| macOS | `Stemma.app` (the first time: right-click, *Open*; the app is signed ad hoc, see `INSTALL.txt`) |
+| macOS | `Stemma.app` (the first time see below) |
 | Windows | `Stemma\Stemma.exe` |
 | Linux | `Stemma/bin/Stemma` |
 | Any system with Java 21 | `bin/stemma` or `bin\stemma.cmd` |
+
+**The first start on macOS.** Stemma is not notarised by Apple, so macOS blocks the first start and only offers *Done*. Then open *System Settings → Privacy & Security*, scroll
+down to *Security*, press **Open Anyway** beside Stemma and confirm. The button is there for about an hour after the blocked start. On macOS 14 and older a
+right click on `Stemma.app` and *Open* is enough.
 
 The application has its own Java runtime, so Java does not have to be installed. Stemma is **portable**: it keeps its settings, the list of repositories
 and its logs in one folder next to the application and writes nothing to your home directory (see [section 20](#20-where-stemma-keeps-its-files)).
@@ -214,7 +218,23 @@ goes back.
 ![A picture before and after the change](../screenshots/28-diff-picture-before-after.png)
 
 **Pictures.** A PNG, JPEG, GIF or BMP file shows the picture **before and after** with its size in pixels and bytes. Pictures larger than 20 MB, and file
-formats Stemma cannot draw (for example WebP, TIFF and SVG), show a note or the text diff.
+formats Stemma cannot draw (for example WebP, TIFF and SVG), show a note or the text diff. The bar above the pictures chooses how they are compared:
+
+- **Side by side** shows both next to each other; they zoom and move together.
+- **Swipe** puts the new picture over the old one, with a line between them: the old picture is at its left, the new one at its right. Drag the line, or
+  move it with the arrow keys.
+- **Overlay** lays the new picture over the old one; the slider between *Before* and *After* sets how much of it is seen.
+- **Difference** marks the changed pixels in pink, on a faint grey picture of what is the same, and says how many there are. A small change of the colour is
+  paler than a large one. It is not available for pictures of more than 25 million pixels.
+
+![The old and the new picture with the swipe line between them](../screenshots/58-diff-picture-swipe.png)
+
+Pictures of different size are aligned at the top left. Your choice is kept for the next picture until you quit Stemma; an added or deleted picture has
+only the zoom.
+
+**Fit** shows the whole picture (a small one is not enlarged), **100 %** its own size, and the plus and minus buttons go in steps up to 3200 %, where every
+pixel stays a sharp square. Ctrl with the mouse wheel and a pinch on the touchpad zoom as well. Drag the picture to move it, or use the wheel. With the
+keyboard, once the picture has the focus: `+` and `-` zoom, `0` fits, `1` is 100 %, the arrow keys move.
 
 **Markdown.** The diff of a `.md` file has the tabs **Text** and **Preview** at the bottom; the preview is the rendered document. A link opens in your
 browser only when you click it.
@@ -311,6 +331,11 @@ working tree without changes). Until you commit, a line above the history says t
 it (also on the remote) and **reset** the branch to it. **Push all tags** is in the menu of the **Push** button. *Check which tags are on origin* asks the remote once
 and marks the tags that exist only on your computer with *local only*.
 
+**Signed tags** (with the system Git). When signing is set up as for commits (see *Sign-off and signature* above), **Create tag**, *Finish release…* and *Finish hotfix…* have
+the box **Sign this tag**. It is ticked by itself when `tag.gpgsign` is `true` in the Git configuration; unticking it leaves this one tag unsigned. A signed tag always
+has a message: without one it gets its own name. The details of a commit then have a line **tag** with the result of the check, in the same words as for a signed
+commit; **Bad signature** means that the tag was changed after signing. The built-in Git shows that a tag is signed, but can neither sign nor check it.
+
 ## 8. Working with remotes
 
 **Fetch** downloads what is new on a remote. The small arrow on the button opens a menu: **Fetch all remotes**, a single remote, and *Fetch settings…*.
@@ -387,6 +412,10 @@ browser; GitLab shows the conversation only to signed-in people. The tab is show
 updates all of them, opens it as a repository of its own or in the file manager, and copies its address. *Repository → Submodules and worktrees → Update submodules* does
 `git submodule update --init --recursive` with a progress window.
 
+- **Update to the newest commit** (menu of a submodule, or *Update submodules to the newest commits* in *Repository → Submodules and worktrees* for all; with the
+  system Git) fetches the submodule and checks out the newest commit of the branch it follows: the one named as `branch` in `.gitmodules`, else the default branch of its
+  remote. The submodule then shows *other commit*: commit that change to keep it, or choose *Update to the recorded commit* to go back. Files you changed are kept, and
+  when a submodule has commits that are on no branch, nothing is moved and Stemma names it.
 - **Add submodule…** (*Repository → Submodules and worktrees*, or the menu of a submodule) asks for the address and a folder (left empty, it gets the name of the repository), clones it and
   stages the folder and `.gitmodules`: commit them to keep the submodule. An address such as `../library.git` is relative to the one of this repository.
 - **Remove submodule…** takes the folder and its entry in `.gitmodules` out and stages that. Commits made in the submodule stay in `.git/modules`.
@@ -400,9 +429,24 @@ checked out. *Repository → Submodules and worktrees → Add worktree…* (or *
 folder, next to the repository by default; the message offers to open it. A repository with worktrees has a **Worktrees** section in the side
 panel: a double click opens one as a repository of its own, the menu shows it in the file manager or removes it (the branch stays).
 
-**Git LFS** (with the system Git and the `git-lfs` program). *Repository → Tools → Git LFS files…* lists the files Git LFS tracks, whether their content
-is downloaded or only the pointer is there, and who holds a lock on them. A right click locks a file on the server, unlocks your own lock, or
-forces someone else's open (when the server allows it). Without `git-lfs` the entry says what is needed.
+- **Move worktree…** moves the folder with everything in it, also changes that are not committed. The new folder must not exist yet. A worktree with submodules cannot be moved.
+- **Lock worktree…** keeps it from being moved, removed or cleaned up, by Stemma and by Git, until **Unlock worktree**; a reason is optional. Good for one on a disk that is not always connected.
+- **Clean up worktrees…** (also in *Repository → Submodules and worktrees*) names the worktrees whose folder is *gone* and lets Git forget them. Their branches stay; locked ones are kept.
+
+**Git LFS** (with the system Git and the `git-lfs` program) keeps large files on a server of their own and only a small *pointer* in the history.
+*Repository → Tools → Git LFS files…* lists the files Git LFS tracks, whether their content is downloaded or only the pointer is there, and who holds a
+lock on them. Without `git-lfs` the entry says what is needed.
+
+![The Git LFS window with patterns, files and locks](../screenshots/59-git-lfs.png)
+
+- **Track** a pattern such as `*.psd` or `video/**`: it is written to `.gitattributes`, and Git LFS is set up in this repository if it is not. With *Also convert the files that are committed already* those files are staged in their new form, for you to commit; files with changes that are not staged are left alone. Older commits stay as they are, so the history does not get smaller. The cross on a pattern ends it.
+- **Set up Git LFS** is offered when the filters are missing in this repository; without them Git would store the contents itself. A hook of your own is not replaced: Git LFS then says what to add to it.
+- **Download contents** gets everything that is only a pointer here; *Download the content* in the menu of a file gets that one.
+- **Remove old contents** frees room on this computer: contents of older commits go when they are pushed and the server confirms that it still has them.
+- A right click **locks** a file on the server, **unlocks** your own lock, or forces someone else's open (when the server allows it).
+
+The built-in Git has no LFS window, but it uses the filters that are set up when it stages or checks out a file. If it cannot find `git-lfs`, staging such a file fails with a
+message, and nothing wrong gets into the history.
 
 ## 9. Combining and rewriting history
 
@@ -558,6 +602,18 @@ so and has a button to take the filter away again. The texts of the rows (subjec
 A click on the gutter selects that commit in the history. The menu of a line offers **Blame the parent** (the version before that commit) and **Back**. Options:
 **Ignore white space** and the revisions of `.git-blame-ignore-revs`. Files over 1 MB or 20,000 lines are not blamed.
 
+**Moved and copied lines.** A line that was moved shows the commit that moved it. The choice above the lines shows the commit that really wrote it instead:
+
+- **As changed**: the commit that put the line where it is (the default).
+- **Moved lines**: also finds lines that were moved or copied within the file.
+- **Moved and copied lines**: also finds lines from other files that were changed in the same commit.
+- **Copied from any file (slow)**: also finds lines from files that did not change, for example when a new file began as a copy of another one. In a large
+  repository this can take minutes; **Cancel** goes back to *As changed*.
+
+The tool tip at the left of a line says where the line was then: the line number and, if it came from another file, that file. **Blame the version before …** goes on
+in that file. Git does not follow very short lines (fewer than about 20 letters and digits within a file, 40 from another file), because they look alike everywhere.
+The choice holds for all files until Stemma ends. It needs the system Git (*Settings → Git*); with the built-in Git it is grey.
+
 ## 14. Overview and statistics
 
 **Overview**, the toolbar button next to *Git Flow*, shows the name, the headline of the README, the location, the logo, the counts (commits, branches, tags, stashes, changed files), and the branch
@@ -679,13 +735,39 @@ the cursor waits for you, and `{select(FEATURE, BUGFIX, HOTFIX)}` offers a word 
 ![The message templates](../screenshots/16-settings-messages.png)
 
 **Accounts.** Add an account per host (`github.com`): the user name and a **personal access token** (for GitHub, create it in the account settings of the service) or the
-path of an SSH key. *Create SSH key…* makes a new key on this computer (Ed25519, or RSA for older servers), protected by a
+path of an SSH key, or sign in with the browser (below). *Create SSH key…* makes a new key on this computer (Ed25519, or RSA for older servers), protected by a
 passphrase if you give one, adds it as an account and shows the **public key**: *Copy* it into your account on the service, whose page Stemma opens
 if you like. *Public key…* beside an account shows it again. A key file is never replaced. Choose in the repository settings which account a repository uses. The master password protects the encrypted secret file.
 
+**Sign in with the browser…** needs no access token for **GitHub** and **GitLab**: Stemma shows a short code and opens the page of the service; sign in there, enter the
+code and allow the access. The account appears by itself and works for Git and for pull requests. Stemma never sees your password. It asks for access to all repositories
+you can reach (GitHub: `repo` and `workflow`; GitLab: `api` and `write_repository`), which you can take back at any time on the page of the service. Tokens that expire are renewed
+by themselves; an account that *has to sign in again* says so in the list. A **server of your own** (GitHub Enterprise, GitLab 17.2 or newer) needs an OAuth application registered there with the
+*device flow* switched on (GitHub: *Enable Device Flow*; GitLab: *Device authorization grant* on and *Confidential* off): enter its host and its client id, which your administrator knows.
+
+**Unlock with the keychain of this computer** (below the master password) is **on by default** and saves typing the master password: as soon as you have set it, or typed it once, the key of the secret file, not the
+password, is put into the keychain of macOS, the data protection of Windows or the Secret Service of Linux (GNOME Keyring, KWallet; needs the program `secret-tool`). The
+secrets themselves stay in the encrypted file. Think about it on a shared computer: the key is then protected only by your login there, and other programs that run
+under your user name may be able to read it. With the configuration folder on another computer, or after **Lock**, Stemma asks for the master password as before.
+Switching the setting off removes the key, and Stemma remembers your choice; you can also switch it off before you set the master password. Keep the master password
+in a safe place all the same: you need it to change it, after **Lock**, and on another computer.
+
 **Updates.** Once a day, a few seconds after the start, Stemma reads one small file of its public repository (`latest.json`) that names the newest version;
-when it is newer than yours, a message offers **Download**. Nothing about you or your computer is sent. *Settings → General* switches this off or
+when it is newer than yours, a message offers **Update…**. Nothing about you or your computer is sent. *Settings → General* switches this off or
 names another address; *Help → Check for updates* looks at once. Development builds do not look by themselves.
+
+![The offer of a new version](../screenshots/60-update.png)
+
+*Update…* shows what is new since your version, with the **Release page** and **Update now**. Nothing is loaded or installed before you press *Update now*. Then Stemma
+
+1. loads the archive for your system from the release on GitHub, with the progress and *Cancel* (*Hide* lets it go on in the background), and compares it with the checksum of the release;
+2. unpacks it beside the installed version, which is not touched, and asks for the restart. *Later* is fine: *Check for updates* and the next start ask again;
+3. closes with **Restart now**, puts the new version in place and starts it. The old version is kept until the new one shows its window, and is put back if anything goes wrong.
+
+Your settings, the library, the log files and every file Stemma does not know stay as they are, also the options for Java you added to the native application. Stemma
+refuses and says why when it cannot work: a folder that may not be written, no room on the disk, Stemma open more than once from the same folder, a Git operation that runs, a
+development build, the universal jar. The way by hand always works: unpack the new version and copy the folder `config` of the old one into it. *Settings → General → Offer to install
+a newer version* switches the update from inside off; the message then only leads to the release page.
 
 **Anonymous usage data.** Stemma asks once, at the first start (and once after an upgrade from a version that did not ask), whether it may count itself. It is **off until you say
 yes**. If you do, then once a day it sends one small message: a **random installation id**, the **version** and the **build number** (shown in *About*). The server adds the date and

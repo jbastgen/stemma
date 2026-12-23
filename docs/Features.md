@@ -96,7 +96,8 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
   the other, or compare with HEAD or the working tree, or the two selected commits. A movable window lists the files that differ (with their diff) and
   the commits only one side has; *since they diverged* (from the merge base) or *the two tips*.
 - **Pictures.** A PNG, JPEG, GIF or BMP file is shown as a picture **before and after** the change, with its size in pixels and bytes, instead of
-  "Binary file". A new or deleted picture shows its one side. Transparent areas are shown on a checkerboard.
+  "Binary file". A new or deleted picture shows its one side. Transparent areas are shown on a checkerboard. **Compare** them side by side, with a line to
+  swipe, as an overlay, or as their difference with the number of changed pixels; **zoom** up to 3200 % and move both together.
 - **Markdown preview.** The diff of a `.md` file has tabs *Text* and *Preview*; the preview shows the rendered Markdown. Links open only on a click and
   only for web addresses.
 - **Files view.** The second view of a repository, *Files*, is a tree of all files of the selected commit (or of HEAD). A click shows the file with
@@ -104,7 +105,7 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
   Folders first, a context menu with *Show history of this file*, *Blame*.
 - **Blame.** A switch above a file shows for each block of lines the short commit id, the author and the age as a colour; a click on a block selects the
   commit in the history, and *Blame the parent* walks back in time. Whitespace changes can be ignored, and the revisions listed in
-  `.git-blame-ignore-revs` are skipped. Files above 1 MB or 20,000 lines are refused with a message.
+  `.git-blame-ignore-revs` are skipped. **Moved and copied lines** can show the commit that wrote them instead of the one that moved them (system Git). Files above 1 MB or 20,000 lines are refused with a message.
 - **Open a file** with *Open with system editor*: the program your system has registered for its type, also for an **old version** of the file, which is
   written as a read-only copy.
 - **Open on the web.** Commits, branches and files can be opened on GitHub, GitLab, Bitbucket, Azure DevOps, Gitea and Forgejo, and on servers of your own
@@ -154,18 +155,20 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
 - **Branches.** Create (from the current branch, a commit or another branch), switch, **rename** (also on the remote), merge into the current branch
   and delete; remote-tracking branches can be checked out.
 - **Tags.** Create lightweight and annotated tags, delete them, **push** them one by one or all at once (*Push all tags*), delete them on the remote and
-  **check which tags exist only locally** (marked *local only*).
+  **check which tags exist only locally** (marked *local only*). **Signed tags** (GPG or SSH key, system Git), also when a release or hotfix is finished;
+  the details of the commit say whether the signature of its tag is valid.
 - **Fetch** from one remote or **from all remotes**, with pruning (*Settings → Git → Fetch*). **Automatic fetch** every 15 minutes to 4 hours for the open
   repositories, quietly and never asking for a password; it is off by default.
 - **Pull and push** with the upstream branch set on the first push, and readable explanations when a push is rejected or needs sign-in.
 - **Force push with lease.** After an amend, a rebase or a squash the *Push* button offers **Force push (with lease)**, which only overwrites the
   remote branch when it is still where you last fetched it; the question lists the commits that would be lost. A plain force push stays hidden unless
   it is switched on (*Settings → Git → Push*).
-- **Git LFS** (system Git with git-lfs): the tracked files, downloaded or not, and their locks; lock, unlock and force-unlock.
-- **Worktrees** (system Git): add one for a new or an existing branch, a side-panel section to open, show and remove them.
+- **Git LFS** (system Git with git-lfs): set it up, track and untrack patterns (with converting the committed files), download contents, remove old ones the server
+  still has; the tracked files, downloaded or not, and their locks; lock, unlock and force-unlock.
+- **Worktrees** (system Git): add one for a new or an existing branch, a side-panel section to open, show, move, lock and remove them, and to clean up those whose folder is gone.
 - **Housekeeping**: size of the history and packing it, a check of all objects with the findings in words (system Git), export and import of all branches and tags as
   one file (bundle), and removing ignored files chosen from a list with their sizes.
-- **Submodules**: a side-panel section with the state of each (not cloned, other commit, conflict), clone and update one or all, open one
+- **Submodules**: a side-panel section with the state of each (not cloned, other commit, conflict), clone and update one or all, to the recorded commit or to the **newest one of their remote** (system Git), open one
   as a repository of its own; add one, remove it (its commits are kept) or only empty its folder.
 - **Pull requests** of GitHub, Bitbucket Cloud, Azure DevOps, Gitea and Forgejo and merge requests of GitLab, in their own view: open, merged and
   closed lists with a search bar; description, conversation, commits and changes; the checks of the continuous integration; mark a draft ready; create (with push, draft and an optional AI suggestion); review with comments on lines, approve and request changes;
@@ -289,8 +292,9 @@ patterns and binary files are left out, secrets are masked, there is a *local on
 ## 15. Accounts, security and privacy
 
 - **Create SSH keys** (Ed25519 or RSA, with a passphrase) without a command line, copy the public key and open the page of the service for it.
+- **Sign in with the browser** to GitHub and GitLab, with a code instead of an access token made by hand; expiring tokens are renewed by themselves.
 - **Accounts** per host with a user name and a token or password for HTTPS, or an SSH key, chosen per repository, kept in an **encrypted secret store**
-  with a master password. Existing credential helpers and the SSH agent keep working. A rejected login is explained.
+  with a master password, and opened by the **keychain of the computer** (macOS, Windows, Linux) unless you switch that off. Existing credential helpers and the SSH agent keep working. A rejected login is explained.
 - **Nothing is sent by default.** Stemma contacts the web only for what you switch on: an AI service, the pictures of authors, and the Git remotes you use; and for one small
   file of its public repository, once a day, that names the newest version (the update check, which can be switched off). The website of the project sets no cookies and loads nothing from other servers.
 - **Anonymous usage data, only if you say yes.** Stemma asks once. If you agree it sends, once a day, a random installation id, the version and the build number; the server adds the date and the
@@ -310,10 +314,11 @@ patterns and binary files are left out, secrets are masked, there is a *local on
 - **Everything is files** you can read: `settings.properties`, the library, the label index, the user mapping, `branding.json`, the prompts and the logs, in
   one folder.
 - **Update check**: once a day, one GET of the file `latest.json` in the public repository (nothing about you is sent), and *Help → Check for updates*.
+- **Update from inside Stemma**: shows what is new, and with *Update now* loads the archive from the release, compares its checksum, and puts it in place with a restart. The old version
+  is kept until the new one runs and comes back if anything fails; settings, logs and your own files stay. Can be switched off, also for a company.
 
 ## 17. Not built yet
 
 Planned, not yet in Stemma:
 
-- OAuth sign-in and the keychain of the operating system, a Git terminal.
-- Moving, locking and pruning worktrees; track patterns, fetch, pull and prune of Git LFS.
+- A Git terminal.

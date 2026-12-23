@@ -11,20 +11,21 @@ No. Stemma has a built-in Git (JGit). If you prefer your own Git, choose it in *
 
 ## Where does Stemma keep its settings?
 
-In one folder: the `config` folder of the installation (or next to the jar). Nothing is written to your home directory or to system locations. Copy
-the folder to take your setup along.
+In one folder: the `config` folder of the installation (or next to the jar). Nothing is written to your home directory or to system locations, except the
+key of the secret store, unless you switch off *Unlock with the keychain of this computer*. Copy the folder to take your setup along.
 
 ## Does Stemma send data anywhere?
 
 When you use an AI feature and have switched AI on, exactly what the settings page says, to the service you chose; with *Local only* nothing leaves
 your computer, and everything that is sent is written to the AI log (*About → Logs*). Once a day it reads one small file of its public repository to
-see whether a newer version is out (switch it off in *Settings → General*). And **only if you say yes** when it asks, once, it sends anonymous usage
+see whether a newer version is out (switch it off in *Settings → General*). Only when you open that offer and press *Update now* it reads what is new
+and loads the new version from GitHub. And **only if you say yes** when it asks, once, it sends anonymous usage
 data: a random installation id, the version and the build number. [Details on the privacy page.](https://www.bastgen.info/stemma/privacy.html)
 
 ## How do I connect to GitHub or GitLab?
 
-Add an account in *Settings → Accounts*: a user name with an access token, or an SSH key, which Stemma can also create for you. Secrets are kept in an
-encrypted file protected by a master password you choose.
+In *Settings → Accounts*: sign in with the browser, or add a user name with an access token, or an SSH key, which Stemma can also create for you. Secrets are kept in an
+encrypted file protected by a master password you choose; the keychain of your computer opens it for you, unless you switch that off (*Settings → Accounts*).
 
 ## Can I use Git Flow without the git-flow tool?
 
@@ -91,10 +92,16 @@ the rest, add an account with a token in *Settings → Accounts*.
 Something they need is missing. Worktrees, bisect, Git LFS and a few more need your own Git instead of the built-in one (*Settings → Git*), and Git
 LFS needs the program `git-lfs` too. Rest the mouse on an entry of a context menu to read what is missing.
 
+## macOS says that Stemma cannot be opened
+
+Stemma is not notarised by Apple. After the blocked start open *System Settings → Privacy & Security*, scroll down to *Security* and press **Open Anyway** beside
+Stemma. On macOS 14 and older a right click on the app and *Open* is enough.
+
 ## How do I update Stemma?
 
-Unpack the new version and copy the folder `config` of the old one into it. Stemma tells you when a newer version is out; *Help → Check for updates*
-looks at once.
+Stemma tells you when a newer version is out; *Help → Check for updates* looks at once. **Update now** loads the new version, checks it and puts it in place with a
+restart. Your settings stay, and the old version comes back if something goes wrong. If your version does not have the button, or Stemma says that it cannot update itself, do it
+by hand: unpack the new version and copy the folder `config` of the old one into it.
 
 ## What is a force push with lease?
 
