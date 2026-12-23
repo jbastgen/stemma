@@ -33,7 +33,7 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
   branch, how many commits you are ahead or behind, how many files have changed and when the last change was made. The library file is kept
   in the configuration folder.
 - **Three layouts.** The library can be shown as **cards**, as a **list with a preview** of the selected repository, or as a **launcher**
-  (one row per repository). A search field filters by name and path.
+  (the ways to add a repository, and one row per repository). A search field filters by name and path. The repository used last is at the top.
 - **Open, clone, create, drop.** *Open…* adds a folder that is a repository, *Clone…* copies one from a web address (optionally shallow, partial or sparse: only the last commits, file contents when needed, only some folders; *Partial copy…* changes that later), *Clone list…* clones every
   address of a pasted list, one after the other, *New…* creates a repository
   (optionally with Git Flow set up in the same step). A folder dragged from the file manager onto the library window is added too, and a
@@ -50,8 +50,9 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
 - **Project logo.** Stemma finds the logo of a project in its folder (a file called `logo`, the project name, or in the usual folders such as
   `docs`, `assets`, `img`) and shows it in the toolbar, in the library and in the overview. A file can be chosen per repository in
   *Repository settings → Logo*. PNG, JPEG, GIF and BMP files are shown; SVG is not.
-- **Repository settings.** Remotes (add, edit, rename, remove), ignore rules, author and access (which account and which name and e-mail
-  address a repository uses), the logo, and the backups made before dangerous actions.
+- **Repository settings.** Remotes (add, edit, rename, remove), ignore rules, attributes, the Git configuration, remembered conflicts, author and
+  access (which account and which name and e-mail address a repository uses), the logo, the shared files, pull requests, notes, and the backups
+  made before dangerous actions.
 - **Editors.** Edit `.gitattributes` and the other attributes files as rules or as text, try which attributes a file gets and apply new line
   endings; change the Git configuration of one or of all repositories, with a table of every entry. Comments are kept; keys that run programs
   need a second press.
@@ -62,7 +63,8 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
 ## 2. History and the commit graph
 
 - **Commit graph** of all branches, remotes and tags, with branch labels and tags as coloured chips on the commits. Main, develop,
-  feature, release and hotfix branches have their own colours, which can be changed (*Settings → Appearance → Graph colours*).
+  feature, release and hotfix branches have their own colours from the start (red, black or grey, blue and green, purple, yellow), which can be
+  changed (*Settings → Appearance → Graph colours*); a merged and deleted branch keeps the colour of its kind.
 - **Side panel** with the branches (local and remote, grouped by folder such as `feature/`), tags, stashes and remotes. A click on a branch
   selects its latest commit in the history, a double-click checks it out, and a context menu (headed by the name of the branch, tag, remote or stash) offers what can be done with it.
 - **Details** of the selected commit: the full message, author with picture, date, the id and the parents, the changed files with the number of
@@ -129,8 +131,8 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
   *Unstage lines* or *Discard lines*; each file keeps its selection while others are open, and the lines of a commit's diff can be copied. Files with conflicts are staged one by one on purpose, because staging
   marks them as resolved.
 - **Hooks**: skip them for one commit (`--no-verify`), and see what they printed after the commit.
-- **Commit.** A summary and a description, a **message template** that fills an empty form (*Settings → Git → Commit message*), and the button
-  *Commit all N* when nothing is staged.
+- **Commit.** A summary and a description, a **message template** that fills an empty form (*Settings → Messages*: placeholders, a word to choose, a place for the
+  cursor, text functions), your **last ten messages** to use again, and the button *Commit all N* when nothing is staged.
 - **Push right after committing:** one box per remote above the commit button, remembered for each repository.
 - **Amend the last commit,** with a new message only or with more changes; a warning is shown when the commit is already published
   (*Settings → Git → Confirmations*).
@@ -144,7 +146,7 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
 - **Stash.** A dialog asks for a message and whether to include untracked files; with the system Git it can also stash **only the selected files** and
   **keep the staged changes**. The side panel shows the age of every stash; a stash opens like a commit with its files and changes. *Apply* (keep the
   stash), *Apply and remove (pop)*, *Create branch from stash…* and *Drop…*; a conflict leaves the stash in place and says so.
-- **Backups.** Before a hard reset or a discard that cannot be undone, Stemma stores the whole working tree under `refs/stemma/…`; the toast has an
+- **Backups.** Before a reset or a discard that cannot be undone, Stemma stores the whole working tree under `refs/stemma/…`; the toast has an
   *Undo* button and *Repository settings → Backups* lists, restores and deletes them. Backups older than 30 days are removed.
 
 ## 6. Branches, tags and remotes
@@ -153,7 +155,7 @@ every change is in the [changelog](../CHANGELOG.md). Where a feature can be swit
   and delete; remote-tracking branches can be checked out.
 - **Tags.** Create lightweight and annotated tags, delete them, **push** them one by one or all at once (*Push all tags*), delete them on the remote and
   **check which tags exist only locally** (marked *local only*).
-- **Fetch** from one remote or **from all remotes**, with pruning (*Settings → Git → Fetch*). **Automatic fetch** every 5 to 60 minutes for the open
+- **Fetch** from one remote or **from all remotes**, with pruning (*Settings → Git → Fetch*). **Automatic fetch** every 15 minutes to 4 hours for the open
   repositories, quietly and never asking for a password; it is off by default.
 - **Pull and push** with the upstream branch set on the first push, and readable explanations when a push is rejected or needs sign-in.
 - **Force push with lease.** After an amend, a rebase or a squash the *Push* button offers **Force push (with lease)**, which only overwrites the
@@ -253,12 +255,13 @@ patterns and binary files are left out, secrets are masked, there is a *local on
 ## 12. Look and feel
 
 - **Themes:** light, dark, or **Automatic**, which follows the operating system (macOS, Windows and Linux desktops that report it).
-- **Accent colour** (a palette or your own, with a colour picker), graph colours, and the icons on the toolbar buttons (*Settings → Appearance*).
+- **Accent colour** (a palette or your own, with a colour picker), graph colours, and coloured or grey icons in the toolbar, the side panel and the menus (*Settings → Appearance*).
 - **17 languages** for the interface (machine-translated and not yet reviewed by native speakers): English, French, German, Luxembourgish, Polish,
   Portuguese, Spanish, Dutch, Danish, Swedish, Swiss German, Hindi, Chinese (Simplified), Cantonese, Norwegian, Thai and Italian.
 - **Command palette** (Ctrl/Cmd+Shift+P or Ctrl/Cmd+K): find and run any action, switch to a branch or repository, jump to a tag or a settings page by a few letters.
 - **Toolbar** that makes room in a narrow window, resizable panels whose widths are remembered, a menu bar (Stemma, Repository, View, Help; native on
   macOS), and the window title with the repository name.
+- **Dialogs** that all look alike and can be moved and resized; notifications that are also written to the log.
 - **Welcome** and **About** dialogs with the system information (to add to a bug report) and a log viewer.
 
 ## 13. Companies and teams
@@ -270,7 +273,8 @@ patterns and binary files are left out, secrets are masked, there is a *local on
   shows *Set by your company*. Git settings are defaults only; personal and secret settings and the consent to usage data cannot be set.
 - **Branding file** (`branding.json`) that is loaded at the start, to roll out one look to a team; import and export from the settings.
 - **Shared label index and user mapping file,** which can live on a shared drive.
-- **Copies in the repository:** `.stemma/labels.index`, `.stemma/users.tsv` and `.stemma/.mailmap` can be kept in each repository (only that repository's labels and people), chosen per repository or as a default, and the `.mailmap` can be managed in the root where Git reads it; Stemma never stages or commits them.
+- **Copies in the repository:** `.stemma/labels.index`, `.stemma/users.tsv` and `.stemma/.mailmap` can be kept in each repository (only that repository's labels and people), chosen per repository or as a default, and the `.mailmap` can be managed in the root where Git reads it. The labels go along with your commits by themselves, unless you prefer to commit them yourself; the
+  user mapping is committed like any other file. Stemma never pushes any of them on its own.
 - **Portable:** the settings, the library and the logs are in one folder; nothing is written to the home directory. Copy the folder to take everything
   along, or point `STEMMA_CONFIG_DIR` to a shared or read-only location.
 
@@ -279,7 +283,8 @@ patterns and binary files are left out, secrets are masked, there is a *local on
 - **Show in the file manager** (Finder, Explorer, Files) and **open a terminal** in the repository (the terminal and the command can be chosen).
 - **Export as Zip:** the repository as it is committed (the selected commit, or HEAD) as a Zip file with only the committed files and no `.git` folder; a window shows the files written and has **Cancel** (nothing half-written stays).
 - **Proxy and certificates:** an HTTP proxy, the certificates of HTTPS servers (also additional certificate authorities), and the SSH host keys.
-- **Keyboard:** ⌘/Ctrl + , for settings, ⌘/Ctrl + O, ⇧⌘/Ctrl + N and ⇧⌘/Ctrl + C to open, create and clone, ⌘/Ctrl + R to reload.
+- **Keyboard:** ⌘/Ctrl + , for settings, ⌘/Ctrl + O, ⇧⌘/Ctrl + N and ⇧⌘/Ctrl + C to open, create and clone, ⇧⌘/Ctrl + F to search in files, ⇧⌘/Ctrl + P
+  for the command palette, ⌘/Ctrl + R to reload.
 
 ## 15. Accounts, security and privacy
 
@@ -287,7 +292,7 @@ patterns and binary files are left out, secrets are masked, there is a *local on
 - **Accounts** per host with a user name and a token or password for HTTPS, or an SSH key, chosen per repository, kept in an **encrypted secret store**
   with a master password. Existing credential helpers and the SSH agent keep working. A rejected login is explained.
 - **Nothing is sent by default.** Stemma contacts the web only for what you switch on: an AI service, the pictures of authors, and the Git remotes you use; and for one small
-  file of the website, once a day, that names the newest version (the update check, which can be switched off). The website of the project sets no cookies and loads nothing from other servers.
+  file of its public repository, once a day, that names the newest version (the update check, which can be switched off). The website of the project sets no cookies and loads nothing from other servers.
 - **Anonymous usage data, only if you say yes.** Stemma asks once. If you agree it sends, once a day, a random installation id, the version and the build number; the server adds the date and the
   country. Nothing else. It is switched off and on in *Settings → General*, the id can be reset, and a company can switch it off for every installation. See the
   [privacy page](https://jbastgen.github.io/stemma/privacy.html).
@@ -304,7 +309,6 @@ patterns and binary files are left out, secrets are masked, there is a *local on
   start scripts and a runnable jar for Java 21.
 - **Everything is files** you can read: `settings.properties`, the library, the label index, the user mapping, `branding.json`, the prompts and the logs, in
   one folder.
-
 - **Update check**: once a day, one GET of the file `latest.json` in the public repository (nothing about you is sent), and *Help → Check for updates*.
 
 ## 17. Not built yet

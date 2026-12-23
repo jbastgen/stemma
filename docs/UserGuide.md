@@ -131,7 +131,7 @@ in *Settings → Appearance → Library*:
 |--------|------------|
 | Cards | a tile per repository with the branch, ahead/behind, changed files and last change |
 | List | a list on the left and a preview of the selected repository |
-| Launcher | one compact row per repository, to open them quickly |
+| Launcher | the ways to add a repository on the left, and one compact row per repository on the right, to open them quickly |
 
 ![The library as a list with a preview](../screenshots/05-library-list-light.png)
 
@@ -156,7 +156,7 @@ Open a repository. The first view is **History**.
   red (*+172 / −29*). A merge is compared with its first parent, as in its details; a renamed file counts as one deleted and one added; a binary file has no lines. The numbers
   are read only while their column is displayed and only for the commits on screen, so they appear a moment after you scroll. In a narrow window these columns
   are left out together with the short id, and nothing is counted.
-- **The note column** marks the commits that have a Git note ([below](#4-reading-the-history)).
+- **The note column** marks the commits that have a Git note (see *Git notes* below).
 - **The columns** show the author, the **date with the time** of the commit (*Today 13:48*, *Yesterday 09:05*, *Nov 14 17:30*, *Nov 14, 2025 08:00*) and the short id.
 - **Select a commit** to see its changed files and its details below: the full message, the author (with picture if you switched them on), the id, the
   parents and the labels. Click a file to see its diff ([section 5](#5-looking-at-changes)).
@@ -174,6 +174,8 @@ Open a repository. The first view is **History**.
 of the history marks the commits that have one; a click on the mark opens the note. The **notes panel** is the narrow strip at the right of the
 window: click it and the panel slides in from the right, click the arrow or the cross and it slides out again. Drag its left edge to make it
 wider.
+
+![The notes panel with the note of a commit](../screenshots/54-notes-panel.png)
 
 - The panel shows the note of the selected commit. A note that looks like **Markdown** is shown formatted; *Edit* switches to the text.
 - Write or change the text and press **Save** (or **Ctrl+S** / **⌘S**): the note is committed to the notes of the repository. Saving an empty
@@ -224,6 +226,8 @@ on the left (a click shows the diff of one on the right) and the commits that **
 commit in the history). **Since they diverged** compares from where the two went apart (what the second side did on its own; the default for branches
 and tags), **The two tips** compares the files of one with the files of the other. The window can be moved and resized and keeps its size.
 
+![Two releases compared](../screenshots/55-compare.png)
+
 **Open a file.** Right-click a file for *Open with system editor* (the program your system has registered for the type of the file), *Show in file manager*, *Show history of
 this file* and *Blame*. For a file of an old commit a read-only copy is opened.
 
@@ -244,7 +248,7 @@ Select the first row of the history (**Uncommitted changes**). Below it are the 
 
    ![Hunks of the working tree](../screenshots/29-diff-working-tree-hunks.png)
 3. **Write the message.** The **Summary** is required and should be one short line; the **Description** is optional. If you set a message template in *Settings →
-   Git → Commit message*, an empty form is filled with it. Two buttons are at the end of the summary: the **clock** opens a menu with your last ten different
+   Messages* ([section 17](#17-settings)), an empty form is filled with it. Two buttons are at the end of the summary: the **clock** opens a menu with your last ten different
    messages in this repository (long ones are shortened there), and a click puts one into the form with its description; the **sparkle** suggests a message
    with the AI (it is only there when the AI is on, and turns into a spinner while the AI works). What you had typed comes back with undo.
 4. **Labels** (if switched on in *Settings → Labels*) are the chips below: click the ones that describe the change. Stemma proposes labels from the branch name and the
@@ -313,7 +317,7 @@ and marks the tags that exist only on your computer with *local only*.
 The button then repeats what you chose last (its tool tip names it), and the message says what came in per remote: *Fetched origin · 3 new commits,
 1 new branch*, or *Everything is up to date*. *Settings → Git → Fetch* also has **Fetch tags** (all tags of the remote, or none) and the switch for the
 repeated choice; the first fetch with **prune** on asks once whether that is wanted.
-*Settings → Git → Fetch* can **prune** deleted remote branches and can fetch **automatically** every 5 to 60 minutes for the open repositories (off by default; it
+*Settings → Git → Fetch* can **prune** deleted remote branches and can fetch **automatically** every 15 or 30 minutes or every 1, 2 or 4 hours for the open repositories (off by default; it
 never asks for a password).
 
 While **Fetch**, **Pull** or **Push** run, a window shows the step, a progress bar and the list of what was done (branches and tags that moved, what the server said). It closes by itself after a success and stays after a failure; *Hide* closes it earlier.
@@ -339,6 +343,8 @@ remote) has **New pull request on …**, which opens the page of the service tha
 **Merged** or **Closed** requests of a remote, and the search bar above it narrows it by number, title, author or branch (every word must be
 found; *Load more* reads further requests). Choose one to read it:
 
+![A pull request with its conversation and checks](../screenshots/51-pull-request.png)
+
 - **Conversation** shows the description and the comments, **Commits** its commits, **Changes** the changed files with their differences and the
   comments on the lines. The commits are fetched into `refs/stemma/…`, so no branch is made. *Check out as pr/12* makes one and switches to it.
 - **Checks:** the line under the title sums up the checks of the newest commit (builds, tests), for example *Checks: 1 of 5 failed*. Press it for
@@ -347,6 +353,8 @@ found; *Load more* reads further requests). Choose one to read it:
   changes** below; the text there is the summary of the review. *Reply* answers a comment at once. When the request has got new commits since you
   wrote a comment, you send it (it stays on the line you saw) or discard it before you approve. Comments not sent yet are lost when you close the
   repository.
+
+  ![The changes of a pull request](../screenshots/52-pull-request-changes.png)
 - **Merge** as a merge commit, squashed or rebased (what the project allows), **Close request** and **Reopen** ask for a second press. Stemma merges
   only the commit you saw: when somebody pushed meanwhile, you are told to reload. **Ready for review** ends a draft, which cannot be merged before.
 
@@ -640,14 +648,14 @@ Switch this off with *Settings → AI → the AI may propose Git commands* (`ai.
 
 | Page | What you can set |
 |------|------------------|
-| **General** | the project folder (where *Clone* and *New* put repositories), reload when the window is used, refresh when files change, log level (Info, Debug, Trace), the update check, the *Buy me a coffee* link, the anonymous usage data; **Git notes**: use them, and fetch and push them along |
+| **General** | the project folder (where *Clone* and *New* put repositories), reload when the window is used, refresh when files change, log level (Info, Debug, Trace), **pull requests** on or off, **Git notes** (use them, and fetch and push them along), whether you commit the label index yourself, the update check, the *Buy me a coffee* link, the anonymous usage data |
 | **Appearance** | the language of the interface, the colour theme (Light, Dark, Automatic), the library layout (Cards, List + preview, Launcher), the open repositories (tabs at the top or a list at the left), the repository layout (details at the bottom or an inspector on the right), the commit graph (curved or angular), the diff (unified or side by side), icons of the toolbar and the side panel, and icons of the menus (each colour or flat grey), author pictures, syntax colours for source files, the accent colour (from the palette, with the colour picker or typed as `#rrggbb`), graph colours, company branding |
-| **Git** | which Git (built-in or system), your name and e-mail, commits (sign-off, signature), confirmations (discard, amend, hard reset), push (force push, tags), fetch (prune, automatic), the ignore file, more `git config` |
+| **Git** | which Git (built-in or system), your name and e-mail, commits (sign-off, signature), confirmations (discard, amend, hard reset, ignored files) and backups, push (force push, tags), fetch (prune, tags, automatic), the names of a new Git Flow set-up, the ignore file, the editors and history tools, more `git config` |
 | **Accounts** | hosts with user name and token or password, or an SSH key |
 | **AI** | the connection and the features ([section 16](#16-ai-helpers-and-cowork)) |
-| **Messages** | the templates for commit and merge messages |
-| **Labels** | switch labels on, the list of labels and their colours, the index file |
-| **Users** | the user mapping |
+| **Messages** | the templates for commit and merge messages (see below) |
+| **Labels** | switch labels on, propose them in the commit form, the list of labels and their colours, the index file, a copy in each repository |
+| **Users** | the user mapping, its file, a copy in each repository, the `.mailmap` |
 | **Merge tool** | an external tool for conflicts |
 | **Integration** | the terminal, the entry *Open with system editor* in the menu of a file (switch), the file manager, links to GitHub, GitLab and others |
 | **Network** | proxy, certificates, SSH host keys |
@@ -662,6 +670,13 @@ repository. The selected row is highlighted. The **+** row at the bottom (*Open 
 right edge of the column to change its width; Stemma remembers it.
 
 ![The appearance settings](../screenshots/12-settings-appearance.png)
+
+**Messages.** A template fills an empty commit form, or proposes the message of a merge. Placeholders are replaced when it is filled in, and each one is a button under the
+template: `{branch}`, `{type}`, `{name}` and `{ticket}` come from the name of the branch (`feature/ABC-12-search`), `{repo}` and `{date}` speak for themselves. `{cursor}` says where
+the cursor waits for you, and `{select(FEATURE, BUGFIX, HOTFIX)}` offers a word to choose. Functions change a text: `uppercase()`, `lowercase()`, `capitalize()`, `trim()` and
+`words()`, which makes words of a branch name. An example: `uppercase({type}): words({name})`. A preview shows the result while you type.
+
+![The message templates](../screenshots/16-settings-messages.png)
 
 **Accounts.** Add an account per host (`github.com`): the user name and a **personal access token** (for GitHub, create it in the account settings of the service) or the
 path of an SSH key. *Create SSH key…* makes a new key on this computer (Ed25519, or RSA for older servers), protected by a
@@ -679,7 +694,7 @@ no repositories, no files, nothing about your computer, and nothing about what y
 versions. Everything is described on the [privacy page of the website](https://jbastgen.github.io/stemma/privacy.html).
 
 *Settings → General → Anonymous usage data* switches it on or off at any time, shows the id, and has **Reset id**, which makes a new random id (the old one stays on the server until it is
-deleted after about 13 months, or on request: send the id to the contact address on the privacy page). The address of the server can be changed, for a server of your own;
+deleted after about 13 months, or on request: send the id to the contact address on the privacy page). The address of the server can be changed in the settings file (`telemetry.url`), for a server of your own;
 only `https` addresses are used. A company can switch it off for every installation with the system property `-Dstemma.telemetry=off` or the
 environment variable `STEMMA_TELEMETRY=off`; the check box is then greyed out and the question is not asked.
 
@@ -702,6 +717,8 @@ The **Settings** button of the toolbar (or *Repository → Repository settings�
 | **Pull requests** | whether the side panel of this repository has the tab of the pull and merge requests: *Default* follows *Settings → General*, *Yes* or *No* decides here |
 | **Notes** | whether the history marks commits with Git notes and offers the notes panel for this repository: *Default* follows *Settings → General*, *Yes* or *No* decides here ([section 4](#4-reading-the-history)) |
 | **Backups** | the backups made before a reset and a discard: restore or delete them (they are removed after 30 days) |
+
+![The rules of the attributes files](../screenshots/56-repository-settings-attributes.png)
 
 **Attributes.** Choose which file you edit: **Shared** (`.gitattributes`, commit it like any file), **This computer**
 (`.git/info/attributes`) or **All my repositories** (the file `core.attributesFile` names). Each rule is a row with the pattern and, to pick from,
@@ -738,7 +755,7 @@ Stemma writes only to its own folders:
 
 | Folder | Content |
 |--------|---------|
-| `config/` (in the application folder; `stemma-config` next to the runnable jar) | `settings.properties`, the library, `branding.json`, the encrypted secrets, the label index, the user mapping, `prompts/`, `avatars/`, `ai-cache/` |
+| `config/` (in the application folder; `stemma-config` next to the runnable jar) | `settings.properties`, the library, `branding.json`, the encrypted secrets, the label index, the user mapping, `prompts/`, `avatars/`, `ai-cache/`, `cache/` (statistics), `backups/` (copies of your Git configuration) |
 | `logs/` | one file per day, `stemma-YYYY-MM-DD.log`, kept 31 days |
 
 Both can be moved with `STEMMA_CONFIG_DIR` and `STEMMA_LOG_DIR`. **About → Logs** shows the log with a filter and a search, errors in red and warnings in orange; **About → System** has the version, the Git
@@ -755,6 +772,8 @@ backend and the folders, to copy into a bug report.
 | **Ctrl+O** | Open a repository |
 | **Ctrl+Shift+N** | New repository |
 | **Ctrl+Shift+C** | Clone a repository |
+| **Ctrl+Shift+F** | Search in the files of the selected commit |
+| **Ctrl+S** | Save the note in the notes panel |
 | **Ctrl+R** | Reload |
 | **Ctrl+Q** | Quit |
 | **Ctrl+Enter** | Send in Cowork |
@@ -767,6 +786,8 @@ On macOS it is **Cmd** instead of **Ctrl**.
 tags (Enter shows the commit), the other repositories of the library and the pages of the settings. A few letters are enough: *new br*, *nwbr* and, in every
 language of the interface, the English words find *New branch…*. The arrow keys choose, **Enter** runs the choice, **Esc** closes. The keys of an action are shown
 beside it. Only what can be done now is listed; the palette does not open over another dialog.
+
+![The command palette](../screenshots/53-command-palette.png)
 
 ## 22. When something goes wrong
 

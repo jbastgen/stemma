@@ -15,20 +15,21 @@ A fast Git client with a graphical interface for Linux, macOS and Windows, with 
 
 ## Download
 
-Take the archive for your system from the [releases page](https://github.com/jbastgen/stemma/releases), unpack it anywhere and start it:
+The newest version is **1.0.0-beta6**. Download the archive for your system, unpack it anywhere and start it:
 
-| You have | Archive | Start |
+| You have | Download | Start |
 |----------|---------|-------|
-| macOS with Apple silicon | `stemma-<version>-mac-aarch64.zip` | `Stemma.app` |
-| Windows | `stemma-<version>-win.zip` | `Stemma\Stemma.exe` |
-| Linux (x64) | `stemma-<version>-linux.zip` | `Stemma/bin/Stemma` |
-| macOS with an Intel processor | `stemma-<version>-mac.zip` | `bin/stemma` (needs Java 21) |
-| Linux on ARM | `stemma-<version>-linux-aarch64.zip` | `bin/stemma` (needs Java 21) |
+| macOS with Apple silicon | [stemma-1.0.0-beta6-mac-aarch64.zip](https://github.com/jbastgen/stemma/releases/download/1.0.0-beta6/stemma-1.0.0-beta6-mac-aarch64.zip) | `Stemma.app` |
+| Windows | [stemma-1.0.0-beta6-win.zip](https://github.com/jbastgen/stemma/releases/download/1.0.0-beta6/stemma-1.0.0-beta6-win.zip) | `Stemma\Stemma.exe` |
+| Linux (x64) | [stemma-1.0.0-beta6-linux.zip](https://github.com/jbastgen/stemma/releases/download/1.0.0-beta6/stemma-1.0.0-beta6-linux.zip) | `Stemma/bin/Stemma` |
+| macOS with an Intel processor | [stemma-1.0.0-beta6-mac.zip](https://github.com/jbastgen/stemma/releases/download/1.0.0-beta6/stemma-1.0.0-beta6-mac.zip) | `bin/stemma` (needs Java 21) |
+| Linux on ARM | [stemma-1.0.0-beta6-linux-aarch64.zip](https://github.com/jbastgen/stemma/releases/download/1.0.0-beta6/stemma-1.0.0-beta6-linux-aarch64.zip) | `bin/stemma` (needs Java 21) |
 
 - **Nothing to install.** The first three archives bring their own Java runtime. Stemma keeps its settings and logs in its own folder.
 - **The first start.** The application is not signed by a registered developer. On macOS choose *Open* from the context menu of `Stemma.app`;
   on Windows choose *More info* and then *Run anyway*. `INSTALL.txt` in the archive says more.
-- **Check the download.** `SHA256SUMS.txt` on the releases page has the checksum of every archive.
+- **Check the download.** [`SHA256SUMS.txt`](https://github.com/jbastgen/stemma/releases/download/1.0.0-beta6/SHA256SUMS.txt) has the checksum of every archive.
+- **Other versions** are on the [releases page](https://github.com/jbastgen/stemma/releases).
 
 ## What it does
 
@@ -40,7 +41,7 @@ Take the archive for your system from the [releases page](https://github.com/jba
 - **Your choice of Git:** the built-in one (JGit) or the Git on your computer
 - **17 languages,** a light and a dark theme, and settings a company can give to all its installations
 
-[All features](docs/Features.md) · [User guide](docs/UserGuide.md) · [Changelog](CHANGELOG.md)
+[Wiki](https://github.com/jbastgen/stemma/wiki) with the user guide and the FAQ · [All features](docs/Features.md) · [User guide](docs/UserGuide.md) · [Changelog](CHANGELOG.md)
 
 ## Privacy
 

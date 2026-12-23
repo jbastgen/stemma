@@ -67,7 +67,7 @@ All people who share an index should also share the same **label definitions** (
 ## A copy in the repository
 
 Besides the file above, Stemma can keep a copy of the labels of **one repository** in that repository: `.stemma/labels.index`. It is a normal
-file of the working tree: you commit it with your files and your colleagues get the labels with `git pull`. Switch it on for all repositories in
+file of the repository that goes along with your commits, and your colleagues get the labels with `git pull`. Switch it on for all repositories in
 **Settings → Labels** or for one in **Repository settings → Shared files** (*Default*, *Yes* or *No*).
 
 - The copy has the same format as the index, one line per event, **sorted** and written as a whole, so two people who label different commits
@@ -96,6 +96,6 @@ Each event records **who** did it (the name in Settings → Git → Commit autho
 
 ## Limits
 
-- Labels are tied to the **commit id**. Rewriting history (rebase, squash, amend) creates new commits, which have no labels; the old ones keep theirs but are not shown any more. Stemma does not carry labels over automatically.
+- Labels are tied to the **commit id**, and rewriting history creates new commits. Stemma gives the labels to the new commit when you **amend**, when you **cherry-pick** (a box in the dialog) and when you **remove something from the whole history**. After a rebase or a squash the new commits have no labels; the old ones keep theirs but are not shown any more.
 - Two repositories with the same first commit (a fork that was not rewritten) share their labels, which is usually what you want.
 - Labels are not pushed or fetched; sharing is the file's job.
