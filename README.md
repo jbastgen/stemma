@@ -55,5 +55,6 @@ log files before you attach them.
 
 ## Licence
 
-Stemma is **free to use, also at work**. It may be passed on unchanged, but not changed or sold; the source code is not public. The exact terms are
-in [LICENSE.txt](LICENSE.txt). The libraries inside have their own licences, listed in the folder `licenses` of every archive.
+Stemma is **free to use, also at work**. It may be passed on unchanged, but not changed or sold; the source code is not public. You use
+it at your own risk: as far as the law allows, the author is not liable for damage or violations caused by using it. The exact terms are in
+[LICENSE.txt](LICENSE.txt). The libraries inside have their own licences, listed in the folder `licenses` of every archive.

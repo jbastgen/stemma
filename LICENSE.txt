@@ -1,5 +1,5 @@
 Stemma Freeware Licence
-Version 1.0
+Version 1.1
 
 Copyright (c) 2026 Jan Bastgen. All rights reserved.
 
@@ -28,12 +28,21 @@ Copyright (c) 2026 Jan Bastgen. All rights reserved.
    folder "licenses" of the archives; the licences of the Java runtime are in the folder "legal" of the runtime.
 
 4. No warranty
-   Stemma is free of charge and is provided "as is", without a warranty of any kind, as far as the law allows this. Keep
-   backups of your repositories.
+   Stemma is free of charge and is provided "as is", without a warranty of any kind, as far as the law allows this. In
+   particular, the author does not promise that Stemma is free of errors, that it is always available, that it suits a
+   certain purpose, or that your way of using it is permitted. Keep backups of your repositories.
 
 5. Liability
-   The author is liable without limit for damage caused by intent or gross negligence, for injury to life, body or health,
-   and wherever the law makes liability mandatory. Beyond that, the author is not liable, as far as the law allows this.
+   You use Stemma at your own risk. In this section, "the author" also means everyone who helps the author to develop or
+   publish Stemma.
+     a) Damage: as far as the law allows this, the author is not liable for any damage caused by using Stemma or by not being
+        able to use it. This includes lost, changed or disclosed data, repositories and commits, interrupted work, lost
+        profit, the cost of restoring data, and damage caused by services or programs of others that Stemma works with.
+     b) Violations: you are responsible for what you do with Stemma. As far as the law allows this, the author is not liable
+        for violations caused by using Stemma, such as violations of laws, contracts, licences, copyrights and other rights
+        of others, data protection, confidentiality, or the rules of your company.
+     c) Exceptions: a) and b) do not limit liability for intent or gross negligence, for injury to life, body or health, or
+        wherever the law makes liability mandatory.
 
 6. End of the licence
    Your rights under this licence end if you break it and do not put that right within 30 days after you were told. A version
