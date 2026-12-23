@@ -1,0 +1,41 @@
+Stemma Freeware Licence
+Version 1.0
+
+Copyright (c) 2026 Jan Bastgen. All rights reserved.
+
+"Stemma" means the application in the form in which the author publishes it, with its documentation, name, logo and design.
+
+1. What you may do
+   You may, free of charge and without a time limit,
+     a) install and use Stemma on any number of computers, for private and for commercial work, alone or in a company;
+     b) make copies for this use and for backup;
+     c) pass on the complete, unchanged archives, with this licence, free of charge;
+     d) change everything that Stemma offers as a setting, including the company settings and the company branding.
+   What you make with Stemma, such as your repositories, commits and files, belongs to you. This licence does not apply to it.
+
+2. What you may not do
+   Without the written permission of the author you may not
+     a) change Stemma, or publish or pass on a changed version of it;
+     b) sell or rent Stemma, or offer it as part of a product or service that is paid for;
+     c) reverse engineer, decompile or disassemble Stemma, except where the law allows it regardless of a contract;
+     d) remove or change its copyright notices or this licence;
+     e) use the name or the logo of Stemma for another product, or in a way that suggests the author supports you.
+
+3. Software of others
+   Stemma contains libraries, fonts and a Java runtime of other authors. Each has its own licence, and that licence takes
+   precedence over this one for that part. Nothing in this licence limits the rights those licences give you, including any
+   right to change such a part or to reverse engineer for debugging such changes. They are named in NOTICE.txt and in the
+   folder "licenses" of the archives; the licences of the Java runtime are in the folder "legal" of the runtime.
+
+4. No warranty
+   Stemma is free of charge and is provided "as is", without a warranty of any kind, as far as the law allows this. Keep
+   backups of your repositories.
+
+5. Liability
+   The author is liable without limit for damage caused by intent or gross negligence, for injury to life, body or health,
+   and wherever the law makes liability mandatory. Beyond that, the author is not liable, as far as the law allows this.
+
+6. End of the licence
+   Your rights under this licence end if you break it and do not put that right within 30 days after you were told. A version
+   that you received under this licence can otherwise be used under it for as long as you like. Later versions of Stemma may
+   come with another licence.

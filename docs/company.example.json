@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "name": "Acme IT",
+  "defaults": {
+    "gitflow.inNewRepositories": true,
+    "gitflow.featurePrefix": "feature/",
+    "labels.inRepository": true,
+    "users.inRepository": true,
+    "messages.commitTemplate": "{select(FEATURE, BUGFIX)}: {cursor}",
+    "git.fetchPrune": true,
+    "git.syncNotes": true,
+    "notes.enabled": true
+  },
+  "locked": {
+    "ai.enabled": false,
+    "ai.localOnly": true,
+    "labels.indexFile": "//fileserver/it/stemma/labels.tsv",
+    "users.file": "//fileserver/it/stemma/users.tsv"
+  },
+  "branding": { "brandColors": ["#0b5fff", "#00a389"], "company": { "name": "Acme Ltd" } },
+  "labels": { "mode": "locked", "list": [ { "id": "feature", "name": "Feature", "color": "#2f9e44" }, { "id": "bugfix", "name": "Bugfix", "color": "#e03131" } ] },
+  "prompts": [ { "category": "Acme", "title": "Release notes", "text": "Write release notes in our style for {range}" } ]
+}

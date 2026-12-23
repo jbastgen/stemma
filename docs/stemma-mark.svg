@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Stemma">
+  <title>Stemma</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16233A"/>
+      <stop offset="1" stop-color="#0E1726"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="14">
+    <!-- trunk: the main line -->
+    <path d="M96 200 V56" stroke="#F6F8FA"/>
+    <!-- branch: leaves the trunk, merges back -->
+    <path d="M96 190 C96 150 168 160 168 128 C168 96 96 106 96 66" stroke="#2FD184"/>
+    <!-- commits -->
+    <circle cx="96" cy="200" r="19" fill="#0E1726" stroke="#F6F8FA"/>
+    <circle cx="96" cy="56" r="19" fill="#0E1726" stroke="#F6F8FA"/>
+    <circle cx="168" cy="128" r="19" fill="#0E1726" stroke="#2FD184"/>
+  </g>
+</svg>
