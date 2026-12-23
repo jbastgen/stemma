@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); the project uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.0-beta6] - 2026-12-23
 
 ### Added
 - **Colour pickers in the settings**: the accent colour and the three brand colours (*Settings → Appearance*) have a picker beside their field. A picked colour is written into the field, and the picker follows what you type.
