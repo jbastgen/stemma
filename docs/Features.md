@@ -295,7 +295,7 @@ patterns and binary files are left out, secrets are masked, there is a *local on
   file of its public repository, once a day, that names the newest version (the update check, which can be switched off). The website of the project sets no cookies and loads nothing from other servers.
 - **Anonymous usage data, only if you say yes.** Stemma asks once. If you agree it sends, once a day, a random installation id, the version and the build number; the server adds the date and the
   country. Nothing else. It is switched off and on in *Settings → General*, the id can be reset, and a company can switch it off for every installation. See the
-  [privacy page](https://jbastgen.github.io/stemma/privacy.html).
+  [privacy page](https://www.bastgen.info/stemma/privacy.html).
 - **No shell, no prompts.** Git runs without a shell, with timeouts and without ever waiting for a password on a hidden prompt.
 - **Logs.** One log file per day (kept 31 days) with a viewer and a level filter in *About → Logs*; every action on a repository and every failure is
   logged. The log level is set in *Settings → General*.

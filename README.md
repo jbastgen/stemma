@@ -41,7 +41,7 @@ The newest version is **1.0.0-beta6**. Download the archive for your system, unp
 - **Your choice of Git:** the built-in one (JGit) or the Git on your computer
 - **17 languages,** a light and a dark theme, and settings a company can give to all its installations
 
-[Wiki](https://github.com/jbastgen/stemma/wiki) with the user guide and the FAQ · [All features](docs/Features.md) · [User guide](docs/UserGuide.md) · [Changelog](CHANGELOG.md)
+[Website](https://www.bastgen.info/stemma/) · [Wiki](https://github.com/jbastgen/stemma/wiki) · [All features](docs/Features.md) · [User guide](docs/UserGuide.md) · [FAQ](docs/FAQ.md) · [Changelog](CHANGELOG.md)
 
 ## Privacy
 

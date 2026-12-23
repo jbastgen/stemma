@@ -2,7 +2,7 @@
 
 Stemma is a Git client for Linux, macOS and Windows with a graphical interface and built-in support for Git Flow. This guide takes you from the
 first start to the everyday work, and then to the settings. If you only want to know what Stemma can do, read [Features](Features.md). For short
-answers see the [FAQ](https://jbastgen.github.io/stemma/faq.html).
+answers see the [FAQ](FAQ.md).
 
 The pictures show made-up repositories. Menu names are written in *italics*, buttons in **bold**. On macOS use **⌘** where the guide says **Ctrl**.
 
@@ -691,7 +691,7 @@ names another address; *Help → Check for updates* looks at once. Development b
 yes**. If you do, then once a day it sends one small message: a **random installation id**, the **version** and the **build number** (shown in *About*). The server adds the date and
 the **country**, which it finds from the IP address of your computer. The application does not store the address; the web server's log keeps it for 30 days. Nothing else is sent: no names,
 no repositories, no files, nothing about your computer, and nothing about what you do in Stemma. The author uses it to see how many installations are active, in how many countries and on which
-versions. Everything is described on the [privacy page of the website](https://jbastgen.github.io/stemma/privacy.html).
+versions. Everything is described on the [privacy page of the website](https://www.bastgen.info/stemma/privacy.html).
 
 *Settings → General → Anonymous usage data* switches it on or off at any time, shows the id, and has **Reset id**, which makes a new random id (the old one stays on the server until it is
 deleted after about 13 months, or on request: send the id to the contact address on the privacy page). The address of the server can be changed in the settings file (`telemetry.url`), for a server of your own;
