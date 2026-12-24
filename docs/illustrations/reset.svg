@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-label="The three kinds of reset and where the changes of the later commits go">
+  <title>The three kinds of reset and where the changes of the later commits go</title>
+  <rect x="1" y="1" width="858" height="298" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <line x1="46" y1="70" x2="226" y2="70" stroke="#d1242f" stroke-width="2.5"/>
+  <circle cx="46" cy="70" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="46" y="97" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">A</text>
+  <circle cx="106" cy="70" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="106" y="97" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">B</text>
+  <circle cx="166" cy="70" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="166" y="97" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">C</text>
+  <circle cx="226" cy="70" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="226" y="97" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">D</text>
+  <rect x="204.4" y="25" width="43.2" height="21" rx="5" fill="#ffffff" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="226.0" y="40" font-size="12" fill="#d1242f" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">main</text>
+  <text x="270" y="66" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Right-click B and choose Reset main to here…</text>
+  <text x="270" y="88" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">The name main moves to B. What happens to the changes of C and D is your choice:</text>
+  <text x="30" y="138" font-size="13" fill="#59636e" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Your choice</text>
+  <text x="420" y="138" font-size="13" fill="#59636e" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Staged</text>
+  <text x="630" y="138" font-size="13" fill="#59636e" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Your files</text>
+  <rect x="20" y="152" width="820" height="38" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="34" y="176" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Keep all changes</text>
+  <text x="248" y="176" font-size="12" fill="#59636e" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git reset --soft</text>
+  <text x="420" y="176" font-size="14" fill="#1a7f37" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">C + D, ready to commit</text>
+  <text x="630" y="176" font-size="14" fill="#1a7f37" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">C + D</text>
+  <rect x="20" y="198" width="820" height="38" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="34" y="222" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Keep changes, unstage them</text>
+  <text x="248" y="222" font-size="12" fill="#59636e" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git reset --mixed</text>
+  <text x="420" y="222" font-size="14" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">nothing</text>
+  <text x="630" y="222" font-size="14" fill="#1a7f37" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">C + D</text>
+  <rect x="20" y="244" width="820" height="38" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="34" y="268" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Throw away all changes</text>
+  <text x="248" y="268" font-size="12" fill="#59636e" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">git reset --hard</text>
+  <text x="420" y="268" font-size="14" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">nothing</text>
+  <text x="630" y="268" font-size="14" fill="#d1242f" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">as in B: C and D are gone</text>
+</svg>

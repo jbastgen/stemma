@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="232" viewBox="0 0 860 232" role="img" aria-label="Before a merge, a fast-forward, and a merge commit">
+  <title>Before a merge, a fast-forward, and a merge commit</title>
+  <rect x="1" y="1" width="858" height="230" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="32" y="34" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Before</text>
+  <text x="316" y="34" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Fast-forward</text>
+  <line x1="292" y1="20" x2="292" y2="212" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="600" y="34" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Merge commit</text>
+  <line x1="576" y1="20" x2="576" y2="212" stroke="#d0d7de" stroke-width="1.5"/>
+  <line x1="46" y1="150" x2="106" y2="150" stroke="#d1242f" stroke-width="2.5"/>
+  <path d="M106 150 C136.0 150 136.0 94 166 94" fill="none" stroke="#0969da" stroke-width="2.5"/>
+  <line x1="166" y1="94" x2="226" y2="94" stroke="#0969da" stroke-width="2.5"/>
+  <circle cx="46" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="46" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">A</text>
+  <circle cx="106" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="106" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">B</text>
+  <circle cx="166" cy="94" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <text x="166" y="121" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">C</text>
+  <circle cx="226" cy="94" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <text x="226" y="121" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">D</text>
+  <rect x="84.4" y="185" width="43.2" height="21" rx="5" fill="#ffffff" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="106.0" y="200" font-size="12" fill="#d1242f" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">main</text>
+  <rect x="177.4" y="53" width="65.1" height="21" rx="5" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="210.0" y="68" font-size="12" fill="#0969da" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">feature</text>
+  <line x1="330" y1="150" x2="510" y2="150" stroke="#d1242f" stroke-width="2.5"/>
+  <circle cx="330" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="330" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">A</text>
+  <circle cx="390" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="390" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">B</text>
+  <circle cx="450" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="450" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">C</text>
+  <circle cx="510" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="510" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">D</text>
+  <rect x="488.4" y="185" width="43.2" height="21" rx="5" fill="#ffffff" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="510.0" y="200" font-size="12" fill="#d1242f" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">main</text>
+  <text x="316" y="66" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">main has no commits of its own:</text>
+  <text x="316" y="84" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">its name just moves on.</text>
+  <line x1="614" y1="150" x2="824" y2="150" stroke="#d1242f" stroke-width="2.5"/>
+  <path d="M664 150 C684.0 150 684.0 94 704 94" fill="none" stroke="#0969da" stroke-width="2.5"/>
+  <line x1="704" y1="94" x2="754" y2="94" stroke="#0969da" stroke-width="2.5"/>
+  <path d="M754 94 C789.0 94 789.0 150 824 150" fill="none" stroke="#0969da" stroke-width="2.5"/>
+  <circle cx="614" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="614" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">A</text>
+  <circle cx="664" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="664" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">B</text>
+  <circle cx="744" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="744" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">E</text>
+  <circle cx="704" cy="94" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <text x="704" y="121" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">C</text>
+  <circle cx="754" cy="94" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <text x="754" y="121" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">D</text>
+  <circle cx="824" cy="150" r="9" fill="#ffffff" stroke="#d1242f" stroke-width="3"/>
+  <text x="824" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">M</text>
+  <rect x="784.4" y="185" width="43.2" height="21" rx="5" fill="#ffffff" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="806.0" y="200" font-size="12" fill="#d1242f" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">main</text>
+  <text x="600" y="58" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Both sides have commits: M joins them.</text>
+</svg>

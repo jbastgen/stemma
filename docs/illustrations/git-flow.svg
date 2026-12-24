@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="384" viewBox="0 0 860 384" role="img" aria-label="Git Flow: main, develop, and the branches for features, releases and hotfixes">
+  <title>Git Flow: main, develop, and the branches for features, releases and hotfixes</title>
+  <rect x="1" y="1" width="858" height="382" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="18" y="36" width="824" height="48" rx="6" fill="#f6f8fa" stroke="#f6f8fa" stroke-width="1.5"/>
+  <rect x="50.4" y="49" width="43.2" height="21" rx="5" fill="#d1242f" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="72.0" y="64" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">main</text>
+  <rect x="18" y="96" width="824" height="48" rx="6" fill="#f6f8fa" stroke="#f6f8fa" stroke-width="1.5"/>
+  <rect x="35.8" y="109" width="72.4" height="21" rx="5" fill="#ffffff" stroke="#9a6700" stroke-width="1.5"/>
+  <text x="72.0" y="124" font-size="12" fill="#9a6700" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">hotfix/…</text>
+  <rect x="18" y="156" width="824" height="48" rx="6" fill="#f6f8fa" stroke="#f6f8fa" stroke-width="1.5"/>
+  <rect x="32.1" y="169" width="79.7" height="21" rx="5" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
+  <text x="72.0" y="184" font-size="12" fill="#8250df" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">release/…</text>
+  <rect x="18" y="226" width="824" height="48" rx="6" fill="#f6f8fa" stroke="#f6f8fa" stroke-width="1.5"/>
+  <rect x="39.5" y="239" width="65.1" height="21" rx="5" fill="#24292f" stroke="#24292f" stroke-width="1.5"/>
+  <text x="72.0" y="254" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">develop</text>
+  <rect x="18" y="296" width="824" height="48" rx="6" fill="#f6f8fa" stroke="#f6f8fa" stroke-width="1.5"/>
+  <rect x="32.1" y="309" width="79.7" height="21" rx="5" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="72.0" y="324" font-size="12" fill="#0969da" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">feature/…</text>
+  <line x1="150" y1="60" x2="830" y2="60" stroke="#d1242f" stroke-width="2.5"/>
+  <path d="M150 60 C175.0 60 175.0 250 200 250" fill="none" stroke="#24292f" stroke-width="2.5"/>
+  <line x1="200" y1="250" x2="830" y2="250" stroke="#24292f" stroke-width="2.5"/>
+  <path d="M200 250 C225.0 250 225.0 320 250 320" fill="none" stroke="#0969da" stroke-width="2.5"/>
+  <line x1="250" y1="320" x2="330" y2="320" stroke="#0969da" stroke-width="2.5"/>
+  <path d="M330 320 C355.0 320 355.0 250 380 250" fill="none" stroke="#0969da" stroke-width="2.5"/>
+  <path d="M380 250 C405.0 250 405.0 180 430 180" fill="none" stroke="#8250df" stroke-width="2.5"/>
+  <line x1="430" y1="180" x2="490" y2="180" stroke="#8250df" stroke-width="2.5"/>
+  <path d="M490 180 C520.0 180 520.0 60 550 60" fill="none" stroke="#8250df" stroke-width="2.5"/>
+  <path d="M490 180 C520.0 180 520.0 250 550 250" fill="none" stroke="#8250df" stroke-width="2.5"/>
+  <path d="M550 60 C580.0 60 580.0 120 610 120" fill="none" stroke="#9a6700" stroke-width="2.5"/>
+  <path d="M610 120 C645.0 120 645.0 60 680 60" fill="none" stroke="#9a6700" stroke-width="2.5"/>
+  <path d="M610 120 C645.0 120 645.0 250 680 250" fill="none" stroke="#9a6700" stroke-width="2.5"/>
+  <path d="M680 250 C702.5 250 702.5 320 725 320" fill="none" stroke="#1a7f37" stroke-width="2.5"/>
+  <line x1="725" y1="320" x2="800" y2="320" stroke="#1a7f37" stroke-width="2.5"/>
+  <circle cx="150" cy="60" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <circle cx="200" cy="250" r="9" fill="#24292f" stroke="#24292f" stroke-width="3"/>
+  <circle cx="250" cy="320" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <circle cx="330" cy="320" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <circle cx="380" cy="250" r="9" fill="#ffffff" stroke="#24292f" stroke-width="3"/>
+  <circle cx="430" cy="180" r="9" fill="#8250df" stroke="#8250df" stroke-width="3"/>
+  <circle cx="490" cy="180" r="9" fill="#8250df" stroke="#8250df" stroke-width="3"/>
+  <circle cx="550" cy="60" r="9" fill="#ffffff" stroke="#d1242f" stroke-width="3"/>
+  <circle cx="550" cy="250" r="9" fill="#ffffff" stroke="#24292f" stroke-width="3"/>
+  <circle cx="610" cy="120" r="9" fill="#9a6700" stroke="#9a6700" stroke-width="3"/>
+  <circle cx="680" cy="60" r="9" fill="#ffffff" stroke="#d1242f" stroke-width="3"/>
+  <circle cx="680" cy="250" r="9" fill="#ffffff" stroke="#24292f" stroke-width="3"/>
+  <circle cx="725" cy="320" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="800" cy="320" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <rect x="521.1" y="22" width="57.8" height="21" rx="5" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
+  <text x="550.0" y="37" font-size="12" fill="#8250df" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">v1.0.0</text>
+  <rect x="651.1" y="22" width="57.8" height="21" rx="5" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
+  <text x="680.0" y="37" font-size="12" fill="#8250df" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">v1.0.1</text>
+  <text x="430" y="368" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">A release and a hotfix go to main, get a tag there, and come back to develop.</text>
+</svg>

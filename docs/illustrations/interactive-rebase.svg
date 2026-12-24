@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="282" viewBox="0 0 860 282" role="img" aria-label="What pick, reword, squash, fixup and drop make of five commits">
+  <title>What pick, reword, squash, fixup and drop make of five commits</title>
+  <defs><marker id="ab36b00" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b36b00"/></marker></defs>
+  <rect x="1" y="1" width="858" height="280" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="32" y="36" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Your list</text>
+  <text x="560" y="36" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">The new history</text>
+  <rect x="30" y="55" width="70" height="27" rx="6" fill="#1a7f37" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="65" y="74" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Pick</text>
+  <text x="114" y="74" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Add the search</text>
+  <text x="236" y="74" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">keeps the commit</text>
+  <rect x="30" y="97" width="70" height="27" rx="6" fill="#0969da" stroke="#0969da" stroke-width="1.5"/>
+  <text x="65" y="116" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Reword</text>
+  <text x="114" y="116" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Ad tests</text>
+  <text x="236" y="116" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">keeps it, with a new message</text>
+  <rect x="30" y="139" width="70" height="27" rx="6" fill="#8250df" stroke="#8250df" stroke-width="1.5"/>
+  <text x="65" y="158" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Squash</text>
+  <text x="114" y="158" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">More tests</text>
+  <text x="236" y="158" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">joins the one above, both messages stay</text>
+  <rect x="30" y="181" width="70" height="27" rx="6" fill="#9a6700" stroke="#9a6700" stroke-width="1.5"/>
+  <text x="65" y="200" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Fixup</text>
+  <text x="114" y="200" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Typo</text>
+  <text x="236" y="200" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">joins the one above, its message goes</text>
+  <rect x="30" y="223" width="70" height="27" rx="6" fill="#d1242f" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="65" y="242" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Drop</text>
+  <text x="114" y="242" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Debug output</text>
+  <text x="236" y="242" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">leaves the commit out</text>
+  <line x1="580" y1="100" x2="580" y2="170" stroke="#0969da" stroke-width="2.5"/>
+  <circle cx="580" cy="100" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <circle cx="580" cy="170" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <text x="606" y="105" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Add the search</text>
+  <text x="606" y="168" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Add tests for the search</text>
+  <text x="606" y="187" font-size="12" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">holds Add tests, More tests and Typo</text>
+  <line x1="500" y1="74" x2="560" y2="96" stroke="#b36b00" stroke-width="2.5" marker-end="url(#ab36b00)"/>
+  <line x1="500" y1="112" x2="560" y2="170" stroke="#b36b00" stroke-width="2.5" marker-end="url(#ab36b00)"/>
+  <line x1="500" y1="154" x2="560" y2="170" stroke="#b36b00" stroke-width="2.5" marker-end="url(#ab36b00)"/>
+  <line x1="500" y1="196" x2="560" y2="170" stroke="#b36b00" stroke-width="2.5" marker-end="url(#ab36b00)"/>
+</svg>

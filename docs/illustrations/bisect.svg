@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-label="A bisect halves the commits in question with every test">
+  <title>A bisect halves the commits in question with every test</title>
+  <rect x="1" y="1" width="858" height="248" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="24" y="32" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Step 1: the first is good, the last is bad, test the middle</text>
+  <line x1="70" y1="60" x2="790" y2="60" stroke="#d0d7de" stroke-width="2.5"/>
+  <circle cx="70" cy="60" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="160" cy="60" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="250" cy="60" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="340" cy="60" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="430" cy="60" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="520" cy="60" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="610" cy="60" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="700" cy="60" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="790" cy="60" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <circle cx="430" cy="60" r="16" fill="none" stroke="#b36b00" stroke-width="2.5"/>
+  <text x="430" y="92" font-size="12" fill="#b36b00" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">test: good</text>
+  <text x="24" y="108" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Step 2: only the right half is left</text>
+  <line x1="70" y1="136" x2="790" y2="136" stroke="#d0d7de" stroke-width="2.5"/>
+  <circle cx="70" cy="136" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="160" cy="136" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="250" cy="136" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="340" cy="136" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="430" cy="136" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="520" cy="136" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="610" cy="136" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="700" cy="136" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="790" cy="136" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <circle cx="610" cy="136" r="16" fill="none" stroke="#b36b00" stroke-width="2.5"/>
+  <text x="610" y="168" font-size="12" fill="#b36b00" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">test: bad</text>
+  <text x="24" y="184" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Step 3</text>
+  <line x1="70" y1="212" x2="790" y2="212" stroke="#d0d7de" stroke-width="2.5"/>
+  <circle cx="70" cy="212" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="160" cy="212" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="250" cy="212" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="340" cy="212" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="430" cy="212" r="9" fill="#1a7f37" stroke="#1a7f37" stroke-width="3"/>
+  <circle cx="520" cy="212" r="9" fill="#ffffff" stroke="#59636e" stroke-width="3"/>
+  <circle cx="610" cy="212" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <circle cx="700" cy="212" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <circle cx="790" cy="212" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <circle cx="520" cy="212" r="16" fill="none" stroke="#b36b00" stroke-width="2.5"/>
+  <text x="520" y="244" font-size="12" fill="#b36b00" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"></text>
+  <text x="520" y="240" font-size="12" fill="#b36b00" text-anchor="middle" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">test: bad, so this commit broke it</text>
+</svg>

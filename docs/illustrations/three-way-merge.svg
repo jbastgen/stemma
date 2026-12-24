@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="296" viewBox="0 0 860 296" role="img" aria-label="A three-way merge compares both sides with their common start">
+  <title>A three-way merge compares both sides with their common start</title>
+  <defs><marker id="a59636e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#59636e"/></marker></defs>
+  <rect x="1" y="1" width="858" height="294" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <rect x="20" y="24" width="246" height="100" rx="8" fill="#f6f8fa" stroke="#59636e" stroke-width="1.5"/>
+  <text x="34" y="47" font-size="14" fill="#59636e" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Base</text>
+  <text x="252" y="47" font-size="12" fill="#59636e" text-anchor="end" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">the common start</text>
+  <text x="34" y="74" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">tax</text>
+  <text x="116" y="74" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">19 %</text>
+  <text x="34" y="95" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">shipping</text>
+  <text x="116" y="95" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">4.90</text>
+  <rect x="307" y="24" width="246" height="100" rx="8" fill="#f6f8fa" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="321" y="47" font-size="14" fill="#d1242f" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Ours</text>
+  <text x="539" y="47" font-size="12" fill="#59636e" text-anchor="end" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">your branch</text>
+  <text x="321" y="74" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">tax</text>
+  <text x="403" y="74" font-size="13" fill="#1f2328" text-anchor="start" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">19 %</text>
+  <text x="321" y="95" font-size="13" fill="#d1242f" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">shipping</text>
+  <text x="403" y="95" font-size="13" fill="#d1242f" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">5.20</text>
+  <rect x="594" y="24" width="246" height="100" rx="8" fill="#f6f8fa" stroke="#0969da" stroke-width="1.5"/>
+  <text x="608" y="47" font-size="14" fill="#0969da" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Theirs</text>
+  <text x="826" y="47" font-size="12" fill="#59636e" text-anchor="end" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">the other branch</text>
+  <text x="608" y="74" font-size="13" fill="#1a7f37" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">tax</text>
+  <text x="690" y="74" font-size="13" fill="#1a7f37" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">7 %</text>
+  <text x="608" y="95" font-size="13" fill="#0969da" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">shipping</text>
+  <text x="690" y="95" font-size="13" fill="#0969da" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">0.00</text>
+  <line x1="143" y1="128" x2="280" y2="166" stroke="#59636e" stroke-width="2.5" marker-end="url(#a59636e)"/>
+  <line x1="430" y1="128" x2="430" y2="166" stroke="#59636e" stroke-width="2.5" marker-end="url(#a59636e)"/>
+  <line x1="717" y1="128" x2="580" y2="166" stroke="#59636e" stroke-width="2.5" marker-end="url(#a59636e)"/>
+  <rect x="180" y="172" width="500" height="102" rx="8" fill="#fff8ec" stroke="#b36b00" stroke-width="1.5"/>
+  <text x="196" y="196" font-size="14" fill="#b36b00" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Result</text>
+  <text x="196" y="223" font-size="13" fill="#1a7f37" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">tax</text>
+  <text x="278" y="223" font-size="13" fill="#1a7f37" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">7 %</text>
+  <text x="330" y="223" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">only one side changed it: taken by itself</text>
+  <text x="196" y="251" font-size="13" fill="#d1242f" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">shipping</text>
+  <text x="278" y="251" font-size="13" fill="#d1242f" text-anchor="start" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">?</text>
+  <text x="330" y="251" font-size="13" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">both changed it: a conflict, you decide</text>
+</svg>

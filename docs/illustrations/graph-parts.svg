@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="372" viewBox="0 0 860 372" role="img" aria-label="How to read the commit graph, row by row">
+  <title>How to read the commit graph, row by row</title>
+  <rect x="1" y="1" width="858" height="370" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <line x1="46" y1="40" x2="46" y2="88" stroke="#9a6700" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <line x1="46" y1="88" x2="46" y2="328" stroke="#24292f" stroke-width="2.5"/>
+  <path d="M46 136 C46 162 80 156 80 184" fill="none" stroke="#0969da" stroke-width="2.5"/>
+  <line x1="80" y1="184" x2="80" y2="232" stroke="#0969da" stroke-width="2.5"/>
+  <path d="M80 232 C80 260 46 254 46 280" fill="none" stroke="#0969da" stroke-width="2.5"/>
+  <circle cx="46" cy="40" r="9" fill="#ffffff" stroke="#9a6700" stroke-width="3"/>
+  <circle cx="46" cy="88" r="9" fill="#24292f" stroke="#24292f" stroke-width="3"/>
+  <circle cx="46" cy="88" r="14" fill="none" stroke="#59636e" stroke-width="1.5"/>
+  <circle cx="46" cy="136" r="9" fill="#ffffff" stroke="#24292f" stroke-width="3"/>
+  <circle cx="80" cy="184" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <circle cx="80" cy="232" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <circle cx="46" cy="280" r="9" fill="#24292f" stroke="#24292f" stroke-width="3"/>
+  <circle cx="46" cy="328" r="9" fill="#24292f" stroke="#24292f" stroke-width="3"/>
+  <rect x="112" y="77" width="65.1" height="21" rx="5" fill="#b36b00" stroke="#b36b00" stroke-width="1.5"/>
+  <text x="144.6" y="92" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">develop</text>
+  <rect x="112" y="173" width="116.2" height="21" rx="5" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="170.1" y="188" font-size="12" fill="#0969da" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">feature/search</text>
+  <rect x="112" y="317" width="57.8" height="21" rx="5" fill="#ffffff" stroke="#8250df" stroke-width="1.5"/>
+  <text x="140.9" y="332" font-size="12" fill="#8250df" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">v0.2.0</text>
+  <text x="112" y="45" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Uncommitted changes</text>
+  <text x="112" y="141" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Merge branch &#x27;feature/search&#x27;</text>
+  <text x="112" y="237" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Find customers by name</text>
+  <text x="112" y="285" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Fix the totals</text>
+  <line x1="372" y1="40" x2="420" y2="40" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="430" y="45" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">The first row</text>
+  <text x="618" y="45" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">what you have not committed yet</text>
+  <line x1="372" y1="88" x2="420" y2="88" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="430" y="93" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">The ring and the filled name</text>
+  <text x="618" y="93" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">the commit and the branch you are on</text>
+  <line x1="372" y1="136" x2="420" y2="136" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="430" y="141" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">A hollow dot</text>
+  <text x="618" y="141" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">a merge: two lines come together</text>
+  <line x1="372" y1="184" x2="420" y2="184" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="430" y="189" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">A name with a frame</text>
+  <text x="618" y="189" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">another branch, at its newest commit</text>
+  <line x1="372" y1="232" x2="420" y2="232" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="430" y="237" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">A line of its own colour</text>
+  <text x="618" y="237" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">commits that were made on that branch</text>
+  <line x1="372" y1="280" x2="420" y2="280" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="430" y="285" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Where two lines meet below</text>
+  <text x="618" y="285" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">here the branch began</text>
+  <line x1="372" y1="328" x2="420" y2="328" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="430" y="333" font-size="14" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">A purple name</text>
+  <text x="618" y="333" font-size="13" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">a tag, for example a release</text>
+</svg>

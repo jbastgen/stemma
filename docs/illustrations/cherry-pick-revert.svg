@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="222" viewBox="0 0 860 222" role="img" aria-label="Cherry-pick copies one commit to your branch, revert adds a commit that undoes one">
+  <title>Cherry-pick copies one commit to your branch, revert adds a commit that undoes one</title>
+  <defs><marker id="ab36b00" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b36b00"/></marker></defs>
+  <rect x="1" y="1" width="858" height="220" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="32" y="34" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Cherry-pick: copy one commit</text>
+  <text x="452" y="34" font-size="15" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">Revert: undo one commit</text>
+  <line x1="420" y1="20" x2="420" y2="202" stroke="#d0d7de" stroke-width="1.5"/>
+  <line x1="46" y1="150" x2="226" y2="150" stroke="#d1242f" stroke-width="2.5"/>
+  <path d="M46 150 C76.0 150 76.0 90 106 90" fill="none" stroke="#0969da" stroke-width="2.5"/>
+  <line x1="106" y1="90" x2="226" y2="90" stroke="#0969da" stroke-width="2.5"/>
+  <line x1="226" y1="150" x2="316" y2="150" stroke="#d1242f" stroke-width="2.5"/>
+  <circle cx="46" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="46" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">A</text>
+  <circle cx="136" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="136" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">B</text>
+  <circle cx="226" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="226" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">E</text>
+  <circle cx="106" cy="90" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <text x="106" y="73" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">C</text>
+  <circle cx="166" cy="90" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <text x="166" y="73" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">D</text>
+  <circle cx="226" cy="90" r="9" fill="#0969da" stroke="#0969da" stroke-width="3"/>
+  <text x="226" y="73" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">F</text>
+  <circle cx="316" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="316" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">D&#x27;</text>
+  <line x1="174" y1="100" x2="303" y2="143" stroke="#b36b00" stroke-width="2.5" marker-end="url(#ab36b00)"/>
+  <rect x="294.4" y="183" width="43.2" height="21" rx="5" fill="#ffffff" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="316.0" y="198" font-size="12" fill="#d1242f" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">main</text>
+  <rect x="257.4" y="79" width="65.1" height="21" rx="5" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+  <text x="290.0" y="94" font-size="12" fill="#0969da" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">feature</text>
+  <line x1="466" y1="150" x2="736" y2="150" stroke="#d1242f" stroke-width="2.5"/>
+  <circle cx="466" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="466" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">A</text>
+  <circle cx="556" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="556" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">B</text>
+  <circle cx="646" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="646" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">C</text>
+  <circle cx="736" cy="150" r="9" fill="#d1242f" stroke="#d1242f" stroke-width="3"/>
+  <text x="736" y="177" font-size="13" fill="#59636e" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">B undone</text>
+  <rect x="714.4" y="183" width="43.2" height="21" rx="5" fill="#ffffff" stroke="#d1242f" stroke-width="1.5"/>
+  <text x="736.0" y="198" font-size="12" fill="#d1242f" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">main</text>
+  <path d="M736 134 C716 84 576 84 558 132" fill="none" stroke="#b36b00" stroke-width="2.5" marker-end="url(#ab36b00)"/>
+  <text x="647" y="78" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">takes back what B changed; B stays in the history</text>
+</svg>
