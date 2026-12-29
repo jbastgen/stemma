@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.0-beta8] - 2026-12-29
+
+### Changed
+- **User guide and wiki**: shorter sections with a heading of their own, 43 new pictures (many show one detail close up), 14 illustrations that explain Git (merge, rebase, reset, Git Flow, bisect and more), and
+  links to the documentation of Git and of the services. Every page of the wiki begins with a list of its parts.
+
+### Fixed
+- **Buttons were cut to "…"** in the banner of a merge, rebase, cherry-pick or revert that waits for its conflicts to be resolved. They now stand below the text, in full.
+- A long text of a check box in a dialog (for example *Download the contents of old files only when they are needed* when cloning) goes on in the next line instead of being cut.
+
 ## [1.0.0-beta7] - 2026-12-24
 
 ### Added
